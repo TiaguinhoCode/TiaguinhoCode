@@ -3,7 +3,7 @@
  "stats": {
   "total": 3564,
   "active_days": 295,
-  "current_streak": 4,
+  "current_streak": 0,
   "longest_streak": 63,
   "best_day": {
    "date": "2026-10-24",
@@ -27,7 +27,7 @@
    "2026-12": 442
   },
   "from": "2025-12-21",
-  "to": "2026-12-24"
+  "to": "2026-12-25"
  },
  "days": [
   {
@@ -1872,6 +1872,11 @@
   },
   {
    "date": "2026-12-24",
+   "level": 0,
+   "count": 0
+  },
+  {
+   "date": "2026-12-25",
    "level": 0,
    "count": 0
   }
