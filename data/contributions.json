@@ -1,9 +1,9 @@
 {
  "user": "TiaguinhoCode",
  "stats": {
-  "total": 3568,
-  "active_days": 294,
-  "current_streak": 1,
+  "total": 3596,
+  "active_days": 296,
+  "current_streak": 2,
   "longest_streak": 63,
   "best_day": {
    "date": "2026-10-24",
@@ -24,10 +24,10 @@
    "2026-09": 195,
    "2026-10": 930,
    "2026-11": 961,
-   "2026-12": 449
+   "2026-12": 477
   },
   "from": "2025-12-28",
-  "to": "2026-12-28"
+  "to": "2026-12-29"
  },
  "days": [
   {
@@ -1833,12 +1833,12 @@
   {
    "date": "2026-12-23",
    "level": 1,
-   "count": 13
+   "count": 23
   },
   {
    "date": "2026-12-24",
-   "level": 0,
-   "count": 0
+   "level": 1,
+   "count": 13
   },
   {
    "date": "2026-12-25",
@@ -1858,7 +1858,12 @@
   {
    "date": "2026-12-28",
    "level": 1,
-   "count": 7
+   "count": 9
+  },
+  {
+   "date": "2026-12-29",
+   "level": 1,
+   "count": 3
   }
  ]
 }
